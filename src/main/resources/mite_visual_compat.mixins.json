@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "com.mite.visualcompat.mixin",
+  "plugin": "com.mite.visualcompat.mixin.CompatMixinPlugin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["NankeSpriteMixin", "KappaIncludeMixin", "KappaGrassIdMixin"],
+  "injectors": {"defaultRequire": 1}
+}

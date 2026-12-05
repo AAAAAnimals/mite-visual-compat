@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "mite_visual_compat",
+  "version": "0.2.1",
+  "name": "MITE Visual Compatibility",
+  "description": "Opt-in client-only compatibility for verified Kappa 5.3 and Nanke resources.",
+  "environment": "client",
+  "mixins": [
+    "mite_visual_compat.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "=26.3",
+    "java": ">=25"
+  },
+  "authors": [
+    "Animal"
+  ],
+  "license": "LicenseRef-Animal-Noncommercial",
+  "contact": {
+    "sources": "https://github.com/AAAAAnimals/mite-visual-compat",
+    "homepage": "https://github.com/AAAAAnimals/mite-visual-compat",
+    "issues": "https://github.com/AAAAAnimals/mite-visual-compat/issues"
+  }
+}
